@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/README.md
+!/pharmacy-management-system/
+!/uml-exercises/
+!/pharmacy-management-system/pharmacy system.drawio.png
+!/uml-exercises/library-borrowing-activity.drawio.png
+!/uml-exercises/library-management-use-cases.drawio.png
+!/uml-exercises/purchase-checkout-sequence.drawio.png
