@@ -12,7 +12,7 @@ The Phase 1 design models parking spaces, vehicles and tickets. The class diagra
 
 ## Project materials
 
-- [Phase 1 design report](parking-lot-design.docx)
+- [Phase 1 design report (PDF)](parking-lot-design.pdf) · [Word version](parking-lot-design.docx)
 - [Interactive parking desk prototype](prototype/Parking%20Desk.html)
 - [Seven prototype screens](prototype/Parking%20Desk%20screens/)
 

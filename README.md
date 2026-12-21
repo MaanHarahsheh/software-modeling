@@ -6,7 +6,7 @@ This collection includes a parking-lot design and prototype, a pharmacy use-case
 
 | Project | Description | Concepts demonstrated | Status |
 |---|---|---|---|
-| [Parking lot management](parking-lot-management-system/README.md) | Inspect the design report, class diagrams and interactive parking desk. | Requirements, classes and Singleton | Phase 1 prototype |
+| [Parking lot management](parking-lot-management-system/README.md) | Read the [design report (PDF)](parking-lot-management-system/parking-lot-design.pdf) and inspect the class diagrams and interactive parking desk. | Requirements, classes and Singleton | Phase 1 prototype |
 | [Pharmacy management](pharmacy-management-system/pharmacy%20system.drawio.png) | Inspect the exported model. | System modeling and diagram export | Use-case diagram |
 | [Library borrowing](uml-exercises/library-borrowing-activity.drawio.png) | Follow the steps in a borrowing workflow. | UML activity diagram | Original diagram |
 | [Library management](uml-exercises/library-management-use-cases.drawio.png) | Trace actors and system goals. | UML use cases | Original diagram |
