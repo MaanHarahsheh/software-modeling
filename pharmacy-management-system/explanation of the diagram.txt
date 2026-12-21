@@ -1,0 +1,8 @@
+
+I analyzed the text to identify that the Doctor ,Pharmacy Technician , and Pharmacist are the primary actors who initiate actions while the Nurse Station and Billing Department act as secondary actors who receive the system's output.
+
+The workflow begins with the submit prescription(use case) perfumed by the Doctor followed by the Pharmacist performs the fill prescription(use case) which has a <<include>> relation to the check patient file and generate label(use case's) because the text states that these steps must occur to complete an order additionally the contact doctor(use case) is <<extended>> relation from fill prescription because it is a conditional action(that occurs only if the pharmacist finds issue).
+ 
+Finally process concludes with the distribution to the nurse station and process billing(use cases)
+which ensure that the physical medication and digital cost data reach their respective external recipients
+

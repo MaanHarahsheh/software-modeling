@@ -1,11 +1,12 @@
 # UML Software Modeling Case Studies
 
-Four UML diagrams cover pharmacy management, library use cases, a borrowing workflow and a checkout sequence. I created these models as academic software modeling exercises.
+This collection includes a parking-lot design and prototype, a pharmacy use-case analysis and three UML exercises on borrowing, library administration and checkout.
 
 ## Design index
 
 | Project | Description | Concepts demonstrated | Status |
 |---|---|---|---|
+| [Parking lot management](parking-lot-management-system/README.md) | Inspect the design report, class diagrams and interactive parking desk. | Requirements, classes and Singleton | Phase 1 prototype |
 | [Pharmacy management](pharmacy-management-system/pharmacy%20system.drawio.png) | Inspect the exported model. | System modeling and diagram export | Use-case diagram |
 | [Library borrowing](uml-exercises/library-borrowing-activity.drawio.png) | Follow the steps in a borrowing workflow. | UML activity diagram | Original diagram |
 | [Library management](uml-exercises/library-management-use-cases.drawio.png) | Trace actors and system goals. | UML use cases | Original diagram |
@@ -13,7 +14,7 @@ Four UML diagrams cover pharmacy management, library use cases, a borrowing work
 
 ## Reading the models
 
-Open the pharmacy diagram in the index to inspect the exported model.
+Read the [pharmacy analysis](pharmacy-management-system/pharmacy-use-case-analysis.pdf), [original explanation](pharmacy-management-system/explanation%20of%20the%20diagram.txt) or [editable pharmacy model](pharmacy-management-system/pharmacy%20system.drawio). The UML exercise folder includes editable diagrams.net files alongside the PNG exports.
 
 ## Pharmacy design
 
@@ -41,4 +42,4 @@ The borrowing activity follows steps across student, system, payment and librari
 
 ## Author
 
-Maa'n Harahsheh.
+Maan Harahsheh. The parking-lot project credits Maan Harahsheh and Laith Bitar.
